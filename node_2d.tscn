@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cue3b6hb4ofyn"]
+
+[ext_resource type="Texture2D" uid="uid://gd66e7uw6pvg" path="res://134071179054002547.jpg" id="1_0e48y"]
+[ext_resource type="Script" uid="uid://brgm1uqi45hq3" path="res://134071179054002547.gd" id="2_epypp"]
+
+[node name="Node2D" type="Node2D" unique_id=1981251405]
+
+[node name="134071179054002547" type="Sprite2D" parent="." unique_id=210889535]
+position = Vector2(521, 362)
+scale = Vector2(0.23854166, 0.17546296)
+texture = ExtResource("1_0e48y")
+script = ExtResource("2_epypp")
